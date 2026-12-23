@@ -7,7 +7,9 @@
 - V1.0.0 候選版已更新套件及介面版本、完成正式建置。
 - 133 項單元測試、24 項 WebKit 介面測試、13 項 PWA／響應式測試及 TypeScript 型別檢查通過。
 - macOS Safari 27.0.1 本機確認查詢、A/B 作答、結算、離線重載及練習紀錄保存。
-- 待正式 HTTPS 部署、Safari 安裝與聆聽、iPhone／iPad 實機驗收。
+- GitHub Pages 已部署 V1.0.0 候選版，HTTPS 強制轉址，九個正式建置檔案的 SHA-256 均一致。
+- macOS Safari 正式網址與加入 Dock 安裝、A/B 作答、結算及紀錄重載通過。
+- 待實機聆聽、安裝後實體斷網及 iPhone／iPad 實機驗收。
 
 ## [0.7.0] — 2026-12-23
 

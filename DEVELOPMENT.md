@@ -1,6 +1,6 @@
 # 開發規範（Development Guide）
 
-日期：2026-12-23｜規格目標：V1.0.0｜狀態：V1.0.0 候選版已建置，待正式 HTTPS 部署及完整 Safari 實機驗收
+日期：2026-12-23｜規格目標：V1.0.0｜狀態：V1.0.0 候選版已 HTTPS 部署，待完整 Safari 實機驗收
 
 ## 1. 技術架構
 
@@ -309,8 +309,8 @@ V0.7.0 驗證紀錄（2026-12-23）：
 | Safari 練習 B | C 與 Cm 分別判定正確及錯誤，解析正常，結算 50% |
 | Safari 本機離線 | 預覽伺服器不可達時重新載入仍顯示離線資源已就緒，三筆答題紀錄和錯題狀態保留 |
 | Safari 音訊 | 已操作單音、齊奏、分解和弦；實際聆聽待確認 |
-| 正式 HTTPS 網址、有效憑證、實際 scope | 待部署 |
-| macOS Safari 加入 Dock、正式網址離線及聆聽 | 待部署後實測 |
+| 正式 HTTPS 網址、有效憑證、實際 scope | 通過，HTTP 301 轉至 HTTPS；GitHub Actions 建置與部署成功，九個正式檔案 SHA-256 與本機一致；Safari 子路徑離線資源就緒 |
+| macOS Safari 加入 Dock、正式網址操作 | 通過，獨立 App 開啟 V1.0.0、離線資源就緒、A 模式 C4/E4/G4 正確、B 模式 Cm 錯誤，重載後兩筆紀錄及 50% 正確率保留；實體斷網及聆聽待確認 |
 | iPhone Safari 主畫面安裝、音效、觸控及離線 | 待實機驗收 |
 | iPad Safari 主畫面安裝、音效、觸控及離線 | 待實機驗收 |
 
@@ -324,4 +324,4 @@ V0.7.0 驗證紀錄（2026-12-23）：
 6. 在已安裝入口斷網後重新開啟，確認查詢、作答與音效仍可用，重開後紀錄保留；完成後恢復網路。
 7. 記錄各裝置的實際結果，修復發現的問題並重測；全部通過後更新 README、ROADMAP 和 CHANGELOG 的正式發布狀態。
 
-目前正式部署位置尚待提供，故上述正式網址及實機安裝驗收尚未完成。
+正式網址：[鋼琴和弦查詢練習](https://evan-liu-0821.github.io/Piano-Chard/)。GitHub Pages 由 `main` 的 `.github/workflows/pages.yml` 執行 Node.js 24、pnpm 鎖定依賴安裝、單元測試、正式建置及部署。首次成功部署見 [GitHub Actions 紀錄](https://github.com/Evan-Liu-0821/Piano-Chard/actions/runs/51338775503)。Mac 已安裝正式網頁 App；兩筆驗收用紀錄已清除並復原預設練習設定。iPhone 與 iPad 實機結果尚待提供。

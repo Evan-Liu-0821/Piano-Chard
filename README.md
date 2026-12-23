@@ -3,7 +3,8 @@
 透過 Safari 使用的自用鋼琴和弦查詢與練習 Web App。以初學者掌握和弦公式、組成音和琴鍵位置為優先，從原位和弦開始。
 
 - 規劃目標：V1.0.0
-- 專案狀態：V1.0.0 正式發布候選版已建置；待 HTTPS 部署與完整 Safari 實機驗收
+- 專案狀態：V1.0.0 候選版已正式部署；待完整 Safari 實機驗收
+- 正式網站：[鋼琴和弦查詢練習](https://evan-liu-0821.github.io/Piano-Chard/)
 - 文件日期：2026-12-23
 
 ## 核心功能
@@ -32,7 +33,7 @@
 
 ## 技術選型
 
-React、TypeScript、Vite、HTML/CSS 鍵盤、Web Audio API、LocalStorage、Service Worker。初版不需要登入、後端或付費 API；預計以靜態網站部署（優先評估 GitHub Pages）。
+React、TypeScript、Vite、HTML/CSS 鍵盤、Web Audio API、LocalStorage、Service Worker。初版不需要登入、後端或付費 API；使用 GitHub Pages 靜態網站部署。
 
 ## V1.0.0 開發與使用方式
 
@@ -108,7 +109,7 @@ React、TypeScript、Vite、HTML/CSS 鍵盤、Web Audio API、LocalStorage、Ser
 
 V1.0.0 通過 133 項單元測試、24 項 WebKit 介面回歸、13 項正式建置 PWA／響應式測試、TypeScript 型別檢查與正式建置。macOS Safari 27.0.1 本機預覽已確認查詢、兩種練習、結果結算及伺服器不可達時重載、紀錄保存。
 
-已產生可部署的 `dist/`。正式網址待提供；正式環境的 HTTPS、Safari 安裝與聆聽、iPhone 及 iPad 實機測試仍待完成。完整驗收進度與操作步驟見 [DEVELOPMENT.md](DEVELOPMENT.md)。
+正式網站已透過 GitHub Actions 部署，HTTP 自動轉至 HTTPS，九個建置檔案的 SHA-256 比對一致。Mac Safari 正式網址及加入 Dock 已驗證安裝、A/B 作答、結算及重載保存紀錄。實際聆聽、安裝後實體斷網及 iPhone、iPad 的實機測試待確認。完整驗收進度見 [DEVELOPMENT.md](DEVELOPMENT.md)。
 
 ## 專案文件
 
